@@ -2,7 +2,7 @@
 
 ## Internship Program
 ### Driver + GUI for Keithley 7001 SWITCH SYSTEM
-07/11 Add ability to scan 14 channels in order for specific testing.
+07/11 Add ability to scan 14 channels in order for specific testing.   
 07/11 Connect Ke2400 driver and GUI with 7001 GUI.
    
 ## Personal Program 
